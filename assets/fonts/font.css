@@ -1,0 +1,16 @@
+/* Local variable fonts — see OFL.txt in this directory for licenses. */
+@font-face {
+  font-family: "Familjen Grotesk";
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./familjen-grotesk.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./instrument-sans.woff2") format("woff2");
+}
